@@ -1,6 +1,10 @@
 ### Status
 
+* [07/29/13] Initial stab, written by Tim Riot.
+
 ### Overview
+
+
 
 ### Getting started
 
