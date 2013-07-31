@@ -40,7 +40,7 @@ EXTENDED
 
 **____x____** - Dimension-based scaling (px, in, cm, mm) 
 
-**____,____** - 
+**____,____** - Commas create multiple files from a single group / layer
 
 examples:
 
