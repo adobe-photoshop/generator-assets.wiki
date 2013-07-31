@@ -10,9 +10,9 @@
 
 ### How to tag
 
-* .png - (.png8, .png24, .png32)
-* .jpg - (.jpg1-10, .jpg1-100)
-* .gif
+**.png** - (.png8, .png24, .png32)
+**.jpg** - (.jpg1-10, .jpg1-100)
+**.gif**
 
 
 ### Where does the output go?
