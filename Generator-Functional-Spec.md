@@ -48,7 +48,7 @@ examples:
 
 **500 x 100 monkey.jpg**
 
-**%50 smurf.png, %500 tuningforks.png**
+**50% smurf.png, 1000% awesome.png**
 
 ### Where does the output go?
 
