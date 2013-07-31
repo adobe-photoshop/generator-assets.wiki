@@ -75,4 +75,4 @@ In order to create and asset that is cropped to the canvas, _Select -> All_ then
 
 ### Generator scares me and I want it to leave me alone 
 
-To disable Generator for ALL documents, go to _Photoshop -> Preferences -> Plug-ins_ and uncheck "Enable Generator". Generator will not generate assets until it is re-enabled in this dialog.
+To disable Generator for ALL documents, go to _Photoshop -> Preferences -> Plug-ins_ and uncheck "Enable Generator". Generator will not generate assets until it is re-enabled in the Preferences dialog.
