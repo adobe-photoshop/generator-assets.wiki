@@ -8,13 +8,14 @@
 
 ### Getting started
 
-In order to output files
-
-1. Select _File -> Generate -> Web Assets_
-2. 
+1. Open a PSD, taking note of it's location
+2. Select _File -> Generate -> Web Assets_
+3. Tag layers or layer groups with names that end in any of the standard file extensions (.png, .jpg, .gif)
+4. Use a file explorer to navigate to the folder where your PSD lives and 
 
 ### How to tag
 
+example.psd 
 
 **.png** - Defaults to png 32. Supported flavors include: .png8, .png24, .png32
 
@@ -22,11 +23,20 @@ In order to output files
 
 **.gif** - Basic alpha transparency.
 
+**___%** - 
+
+**200% example.png**
+
+**fred.jpg5**
+
+**woohoo.gif**
 
 ### Where does the output go?
 
 Once _Generate -> Web Assets_ is enabled for your document and you've tagged a few layers / groups, a folder called "{PSD name}-assets" in the same directory as your PSD.
 
-### W
+### Why do layers / groups that bleed off convas appear as complete assets?
+
+
 
 ### Generator scares me and I want it to leave me alone 
