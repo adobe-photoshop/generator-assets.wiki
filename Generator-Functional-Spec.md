@@ -6,7 +6,7 @@
 
 Most casual users will interact with the Generator platform via the user-facing feature, _File -> Generate -> Web Assets_. 
 
-The primary function of this feature is to expedite the creation and update of bitmap image assets. By creating a direct connection between the layer(s) that comprise an asset and the output itself, a repetitive, time-consuming, manual process can be greatly optimized.
+The primary function of this feature is to expedite the creation and update of bitmap image assets. By creating a direct connection between the layer(s) that comprise an asset and the output itself, the time-consuming, manual process of asset production can be greatly optimized.
 
 ### Getting started
 
