@@ -14,7 +14,7 @@ The primary function of this feature is to expedite the creation and update of b
 2. Select _File -> Generate -> Web Assets_
 3. Tag layers or layer groups with names that end in any of the standard file extensions ( **.png**, **.jpg**, **.gif** )
 4. Use a file explorer to navigate to the folder where your PSD lives, then open the folder _{PSD name}-assets_ 
-5. 
+5. Drink from the keg of glory
 
 ### How to tag
 
