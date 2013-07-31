@@ -28,11 +28,11 @@ BASIC
 
 examples:
 
-**fred.png24**
+**rad.png24**
 
-**fred.jpg5**
+**middling.jpg5**
 
-**woohoo.gif**
+**oldschool.gif**
 
 EXTENDED
 
@@ -48,7 +48,7 @@ examples:
 
 **500 x 100 monkey.jpg**
 
-**50% smurf.png, 1000% awesome.png**
+**50% kooky.png, 1000% awesome.png**
 
 ### Where does the output go?
 
