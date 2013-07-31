@@ -65,7 +65,7 @@ The generation of web assets is enabled on a per document basis and is off by de
 
 ### On uniqueness
 
-Because Generator creates a direct connection between the tagged layer name and the output file type and name, it is important to create unique names for your assets. 
+Because Generator creates a direct connection between the tagged layer name and the output file name / type, it is important to create unique names for your assets. If two layers are tagged with exactly the same name, only the first layer ( in the visual stack order of the layers panel ) will be created. 
 
 ### Why do layers / groups bleed off the canvas appear as complete assets?
 
