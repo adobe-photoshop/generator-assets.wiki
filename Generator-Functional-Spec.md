@@ -4,7 +4,7 @@
 
 ### Overview
 
-
+Most casual users will only interact with the Generator platform via the user-facing feature, Generate -> Web Assets.
 
 ### Getting started
 
