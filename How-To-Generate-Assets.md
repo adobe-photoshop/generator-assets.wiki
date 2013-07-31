@@ -17,6 +17,6 @@
 
 ### Where does the output go?
 
-Once Generate -> Web Assets is enabled for your document and you've tagged a few layers / groups, a folder called "{PSD name}-assets" in the same directory as your PSD.
+Once _Generate -> Web Assets_ is enabled for your document and you've tagged a few layers / groups, a folder called "{PSD name}-assets" in the same directory as your PSD.
 
 ### Will this 
