@@ -57,7 +57,7 @@ examples:
 
 Assets are generated in a folder called _{PSD name}-assets_ in the same directory as your PSD, once _Generate -> Web Assets_ is enabled for your document and you've tagged a few layers / groups.
 
-When creating assets from unsaved documents, a folder called _Untitled-1-assets_ will be created on the desktop. Once this document is saved, a new _{PSD name}-assets_ will be created next to the PSD wherever it was saved.
+When creating assets from unsaved documents, a folder called _Untitled-1-assets_ will be created on the desktop. Once the document is saved, a new _{PSD name}-assets_ will be created next to the PSD wherever it was saved and _Untitled-1-assets_ will be removed from the desktop.
 
 ### Asset generation is controlled on a per document basis
 
