@@ -22,7 +22,7 @@ BASIC
 
 **.png** - Defaults to png 32. Supported flavors include: **.png8**, **.png24**, **.png32**
 
-**.jpg** - Default quality is 8 (or 80). Supported variants include: .jpg(1-10), .jpg(1-100)
+**.jpg** - Default quality is 8 (or 80). Supported variants include: **.jpg**(1-10), **.jpg**(1-100)
 
 **.gif** - Basic alpha transparency
 
