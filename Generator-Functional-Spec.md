@@ -61,7 +61,11 @@ When creating assets from unsaved documents, a folder called _Untitled-1-assets_
 
 ### Asset generation is controlled on a per document basis
 
-The generation of web assets is enabled on a per document basis and is off by default. However, once a user selects _Generate -> Web Assets_, Generator will remember that choice until the user disables web assets for that document or disables Generator completely.
+The generation of web assets is enabled on a per document basis and is off by default. However, once you selects _Generate -> Web Assets_, Generator will remember that choice until the user disables web assets for that document or disables Generator completely.
+
+### On uniqueness
+
+Because Generator creates a direct connection between the tagged layer name and the output file type and name, it is important to create unique names for your assets. 
 
 ### Why do layers / groups bleed off the canvas appear as complete assets?
 
