@@ -10,9 +10,9 @@
 
 ### How to tag
 
-**.png** - Defaults to png 32 compression. Supported flavors include: .png8, .png24, .png32)
+**.png** - Defaults to png 32 compression. Supported flavors include: .png8, .png24, .png32
 
-**.jpg** - Default compression is 8 (or 80). Supported .jpg1-10, .jpg1-100)
+**.jpg** - Default compression is 8 (or 80). Supported .jpg(1-10), .jpg(1-100)
 
 **.gif**
 
