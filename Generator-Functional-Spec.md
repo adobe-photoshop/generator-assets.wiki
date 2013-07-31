@@ -4,7 +4,9 @@
 
 ### Overview
 
-Most casual users will interact with the Generator platform via the user-facing feature, Generate -> Web Assets.
+Most casual users will interact with the Generator platform via the user-facing feature, Generate -> Web Assets. The primary function of this feature is to expedite the creation and update of bitmap image assets.
+
+
 
 ### Getting started
 
