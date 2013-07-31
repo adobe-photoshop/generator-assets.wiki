@@ -15,7 +15,7 @@
 
 ### How to tag
 
-Basic
+BASIC
 
 **.png** - Defaults to png 32. Supported flavors include: **.png8**, **.png24**, **.png32**
 
@@ -27,7 +27,7 @@ Basic
 
 **woohoo.gif**
 
-Extended
+EXTENDED
 
 **___%** - Percentage-based scaling
 
