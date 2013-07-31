@@ -45,6 +45,6 @@ When creating assets from unsaved documents, a folder called _Untitled-1-assets_
 
 ### Why do layers / groups that are cropped by the canvas appear as complete assets?
 
-
+In order to create a layer / group mask to
 
 ### Generator scares me and I want it to leave me alone 
