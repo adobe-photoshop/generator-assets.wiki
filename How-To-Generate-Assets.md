@@ -6,6 +6,8 @@
 
 
 ### Getting started
+Launch 
+_Generate -> Web Assets_
 
 
 ### How to tag
@@ -22,3 +24,5 @@
 Once _Generate -> Web Assets_ is enabled for your document and you've tagged a few layers / groups, a folder called "{PSD name}-assets" in the same directory as your PSD.
 
 ### Will this 
+
+### Generator scares me and I want it to leave me alone 
