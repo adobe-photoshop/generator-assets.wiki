@@ -27,6 +27,7 @@ BASIC
 **.gif** - Basic alpha transparency
 
 examples:
+
 **fred.jpg5**
 
 **woohoo.gif**
@@ -35,9 +36,12 @@ EXTENDED
 
 **___%** - Percentage-based scaling
 
-**___x___**
+**___x___** - Dimension-based scaling
+
+**___,___** - 
 
 examples:
+
 **200% example.png**
 
 **500 x 100 monkeys.jpg**
