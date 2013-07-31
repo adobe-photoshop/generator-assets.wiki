@@ -56,8 +56,8 @@ Assets are generated in a folder called _{PSD name}-assets_ in the same director
 
 When creating assets from unsaved documents, a folder called _Untitled-1-assets_ will be created on the desktop.
 
-### Why do layers / groups that are cropped by the canvas appear as complete assets?
+### Why do layers / groups bleed off the canvas appear as complete assets?
 
-In order to create a layer / group mask to
+In order to create and asset that is cropped to the canvas, _Select -> All_ then create a layer or group mask. 
 
 ### Generator scares me and I want it to leave me alone 
