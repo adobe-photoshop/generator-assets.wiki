@@ -58,6 +58,8 @@ When creating assets from unsaved documents, a folder called _Untitled-1-assets_
 
 ### Why do layers / groups bleed off the canvas appear as complete assets?
 
-In order to create and asset that is cropped to the canvas, _Select -> All_ then create a layer or group mask. 
+Assets destined for use in responsive designs will be variably visible depending on the form factor and context they are viewed in. Because of this, Generator takes a non-destructive and non-prescriptive approach to asset output, maintaining all the pixel data unless specifically masked out by the user.
+
+In order to create and asset that is cropped to the canvas, _Select -> All_ then create a layer or group mask. The bounds of the layer mask will be used to determine how big the asset is.
 
 ### Generator scares me and I want it to leave me alone 
