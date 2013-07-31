@@ -10,7 +10,13 @@
 
 ### How to tag
 
+* .png - (.png8, .png24, .png32)
+* .jpg - (.jpg1-10, .jpg1-100)
+* .gif
+
 
 ### Where does the output go?
 
 Once Generate -> Web Assets is enabled for your document and you've tagged a few layers / groups, a folder called "{PSD name}-assets" in the same directory as your PSD.
+
+### Will this 
