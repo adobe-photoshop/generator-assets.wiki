@@ -38,7 +38,7 @@ EXTENDED
 
 **____%** - Percentage-based scaling
 
-**____x____** - Dimension-based scaling (px, in, cm, mm) 
+**____x____** - Dimension-based scaling defaults to pixels, other units include: px, in, cm, mm
 
 **____,____** - Commas create multiple files from a single group / layer
 
