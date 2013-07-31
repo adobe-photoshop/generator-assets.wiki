@@ -56,6 +56,10 @@ Assets are generated in a folder called _{PSD name}-assets_ in the same director
 
 When creating assets from unsaved documents, a folder called _Untitled-1-assets_ will be created on the desktop.
 
+### Asset generation is controlled on a per document basis
+
+The generation of web assets is enabled on a per document basis and is off be default. However, once a user selects _Generate -> Web Assets_, Generator will remember that choice until the user disables web assets for that document or disables Generator completely.
+
 ### Why do layers / groups bleed off the canvas appear as complete assets?
 
 Assets destined for use in responsive designs will be variably visible depending on the form factor and context they are viewed in. Because of this, Generator takes a non-destructive and non-prescriptive approach to asset output, maintaining all the pixel data unless specifically masked out by the user.
