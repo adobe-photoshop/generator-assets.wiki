@@ -28,6 +28,8 @@ BASIC
 
 examples:
 
+**fred.png24**
+
 **fred.jpg5**
 
 **woohoo.gif**
