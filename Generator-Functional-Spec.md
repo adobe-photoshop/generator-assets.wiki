@@ -26,6 +26,7 @@ BASIC
 
 **.gif** - Basic alpha transparency
 
+examples:
 **fred.jpg5**
 
 **woohoo.gif**
@@ -36,6 +37,7 @@ EXTENDED
 
 **___x___**
 
+examples:
 **200% example.png**
 
 **500 x 100 monkeys.jpg**
