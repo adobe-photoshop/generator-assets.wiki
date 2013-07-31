@@ -18,7 +18,7 @@ The primary function of this feature is to expedite the creation and update of b
 
 ### How to tag
 
-BASIC
+**BASIC**
 
 **.png** - Defaults to png 32. Supported flavors include: **.png8**, **.png24**, **.png32**
 
