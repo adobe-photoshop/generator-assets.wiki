@@ -1,6 +1,6 @@
 ### Status
 
-* [07/29/13] Initial stab, written by Tim Riot.
+* [07/30/13] Initial stab, written by Tim Riot.
 
 ### Overview
 
@@ -10,8 +10,10 @@
 
 ### How to tag
 
-**.png** - (.png8, .png24, .png32)
-**.jpg** - (.jpg1-10, .jpg1-100)
+**.png** - Defaults to png 32 compression. Supported flavors include: .png8, .png24, .png32)
+
+**.jpg** - Default compression is 8 (or 80). Supported .jpg1-10, .jpg1-100)
+
 **.gif**
 
 
