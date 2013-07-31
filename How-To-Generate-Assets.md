@@ -41,6 +41,8 @@ Extended
 
 Once _Generate -> Web Assets_ is enabled for your document and you've tagged a few layers / groups, a folder called "{PSD name}-assets" in the same directory as your PSD.
 
+When creating assets from unsaved documents, a folder called _Untitled-1-assets_ will be created on the desktop.
+
 ### Why do layers / groups that are cropped by the canvas appear as complete assets?
 
 
