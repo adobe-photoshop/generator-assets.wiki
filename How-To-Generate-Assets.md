@@ -10,14 +10,14 @@
 
 1. Open a PSD, taking note of it's location
 2. Select _File -> Generate -> Web Assets_
-3. Tag layers or layer groups with names that end in any of the standard file extensions (.png, .jpg, .gif)
+3. Tag layers or layer groups with names that end in any of the standard file extensions (**.png**, **.jpg**, **.gif**)
 4. Use a file explorer to navigate to the folder where your PSD lives and 
 
 ### How to tag
 
 example.psd 
 
-**.png** - Defaults to png 32. Supported flavors include: .png8, .png24, .png32
+**.png** - Defaults to png 32. Supported flavors include: **.png8**, **.png24**, **.png32**
 
 **.jpg** - Default quality is 8 (or 80). Supported variants include: .jpg(1-10), .jpg(1-100)
 
