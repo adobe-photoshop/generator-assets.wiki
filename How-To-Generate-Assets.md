@@ -21,9 +21,11 @@ example.psd
 
 **.jpg** - Default quality is 8 (or 80). Supported variants include: .jpg(1-10), .jpg(1-100)
 
-**.gif** - Basic alpha transparency.
+**.gif** - Basic alpha transparency
 
-**___%** - 
+**___%** - Percentage-based scaling
+
+**___x___**
 
 **200% example.png**
 
