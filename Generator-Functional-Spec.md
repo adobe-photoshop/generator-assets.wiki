@@ -52,7 +52,7 @@ examples:
 
 ### Where does the output go?
 
-Once _Generate -> Web Assets_ is enabled for your document and you've tagged a few layers / groups, a folder called _{PSD name}-assets_ in the same directory as your PSD.
+Assets are created in a folder called _{PSD name}-assets_ in the same directory as your PSD, once _Generate -> Web Assets_ is enabled for your document and you've tagged a few layers / groups.
 
 When creating assets from unsaved documents, a folder called _Untitled-1-assets_ will be created on the desktop.
 
