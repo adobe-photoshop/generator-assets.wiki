@@ -11,7 +11,7 @@ The primary function of this feature is to expedite the creation and update of i
 ### Getting started
 
 1. Open a PSD, taking note of it's location
-2. Select _File -> Generate -> Web Assets_
+2. Select the menu item _File -> Generate -> Web Assets_
 3. Tag layers or layer groups with names that end in any of the standard file extensions ( **.png**, **.jpg**, **.gif** )
 4. Use a file explorer to navigate to the folder where your PSD lives, then open the folder _{PSD name}-assets_ 
 5. Drink from the keg of glory
@@ -55,7 +55,7 @@ examples:
 
 ### Where does the output go?
 
-Assets are generated in a folder called _{PSD name}-assets_ in the same directory as your PSD, once _Generate -> Web Assets_ is enabled for your document and you've tagged a few layers / groups.
+Assets are generated in a folder called _{PSD name}-assets_ in the same directory as your PSD, once the menu item _Generate -> Web Assets_ is enabled for your document and you've tagged a few layers / groups.
 
 When creating assets from unsaved documents, a folder called _Untitled-1-assets_ will be created on the desktop. Once the document is saved, a new _{PSD name}-assets_ will be created next to the PSD wherever it was saved and _Untitled-1-assets_ will be removed from the desktop.
 
@@ -74,3 +74,5 @@ Assets destined for use in responsive designs will be variably visible depending
 In order to create and asset that is cropped to the canvas, _Select -> All_ then create a layer or group mask. The bounds of the layer mask will be used to determine how big the asset is.
 
 ### Generator scares me and I want it to leave me alone 
+
+To disable Generator for ALL documents, go to _Photoshop -> Preferences -> Plug-ins_ and uncheck "Enable Generator". Generator will not generate assets until it is re-enabled in this dialog.
