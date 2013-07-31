@@ -23,7 +23,11 @@ Basic
 
 **.gif** - Basic alpha transparency
 
-Extend
+**fred.jpg5**
+
+**woohoo.gif**
+
+Extended
 
 **___%** - Percentage-based scaling
 
@@ -31,11 +35,7 @@ Extend
 
 **200% example.png**
 
-**fred.jpg5**
-
-**woohoo.gif**
-
-**500 x 100 monkeys.jpg, tuningforks.png**
+**500 x 100 monkeys.jpg**
 
 ### Where does the output go?
 
