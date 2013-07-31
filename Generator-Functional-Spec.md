@@ -46,9 +46,9 @@ examples:
 
 **200% gorilla.png**
 
-**500 x 100 monkey.jpg**
+**300 x 200 monkey.jpg**
 
-**500in x 100in monkey.jpg**
+**50in x 10in gargantuan.jpg**
 
 **50% kooky.png, 1000% awesome.png**
 
