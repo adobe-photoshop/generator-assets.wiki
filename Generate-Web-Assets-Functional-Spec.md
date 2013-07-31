@@ -67,7 +67,7 @@ The generation of web assets is enabled on a per document basis and is off by de
 
 Because Generator creates a direct connection between the tagged layer name and the output file name / type, it is important to create unique names for your assets. If two layers are tagged with exactly the same name, only the first layer ( in the visual stack order of the layers panel ) will be created. 
 
-### Why do layers / groups bleed off the canvas appear as complete assets?
+### Why do layers / groups that bleed off the canvas appear as complete assets?
 
 Assets destined for use in responsive designs will be variably visible depending on the form factor and context they are viewed in. Because of this, Generator takes a non-destructive and non-prescriptive approach to asset output, maintaining all the pixel data unless specifically masked out by the user.
 
