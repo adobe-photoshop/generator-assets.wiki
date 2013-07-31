@@ -34,7 +34,7 @@ examples:
 
 EXTENDED
 
-**___%** - Percentage-based scaling
+**____%** - Percentage-based scaling
 
 **____x____** - Dimension-based scaling
 
