@@ -39,7 +39,7 @@ example.psd
 
 Once _Generate -> Web Assets_ is enabled for your document and you've tagged a few layers / groups, a folder called "{PSD name}-assets" in the same directory as your PSD.
 
-### Why do layers / groups that bleed off convas appear as complete assets?
+### Why do layers / groups that are cropped by the canvas appear as complete assets?
 
 
 
