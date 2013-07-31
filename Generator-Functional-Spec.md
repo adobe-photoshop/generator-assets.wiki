@@ -18,7 +18,7 @@ The primary function of this feature is to expedite the creation and update of b
 
 ### How to tag
 
-**BASIC**
+BASIC
 
 **.png** - Defaults to png 32. Supported flavors include: **.png8**, **.png24**, **.png32**
 
@@ -42,9 +42,11 @@ EXTENDED
 
 examples:
 
-**200% example.png**
+**200% gorilla.png**
 
-**500 x 100 monkeys.jpg**
+**500 x 100 monkey.jpg**
+
+**%50 smurf.png, %500 tuningforks.png**
 
 ### Where does the output go?
 
