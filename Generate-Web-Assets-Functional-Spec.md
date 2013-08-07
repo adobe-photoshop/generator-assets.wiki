@@ -4,7 +4,7 @@
 
 ### Overview
 
-For the initial release, most casual users will interact with the Generator technology via the user-facing feature, Web Asset generation. 
+For the initial release, most casual users will interact with the Generator technology via the user-facing feature, web asset generation. 
 
 The primary function of this feature is to expedite the creation and update of image assets. By creating a direct connection between the layer(s) that comprise an asset and the output itself, the time-consuming process of asset production can be greatly optimized.
 
@@ -31,11 +31,11 @@ BASIC
 
 examples:
 
-**rad.png24**
+*  `rad.png24`
 
-**middling.jpg5**
+*  `middling.jpg5`
 
-**oldschool.gif**
+*  `oldschool.gif`
 
 EXTENDED
 
@@ -47,11 +47,11 @@ EXTENDED
 
 examples:
 
-**200% gorilla.png**
+*  `200% gorilla.png`
 
-**300 x 200 disproportionate.jpg** _or_ **50in x 10in gargantuan.png**
+*  `300 x 200 disproportionate.jpg` _or_ `50in x 10in gargantuan.png`
 
-**50% kooky.png, 1000% awesome.jpg**
+*  `50% kooky.png, 1000% awesome.jpg`
 
 ### Where does the output go?
 
