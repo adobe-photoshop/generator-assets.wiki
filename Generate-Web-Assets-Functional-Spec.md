@@ -67,7 +67,7 @@ The generation of web assets is enabled on a per document basis and is off by de
 Because the _Web Assets_ plug-in creates a direct connection between the tagged layer name and the output file name / type, it is important to create unique names for your assets. If two layers are tagged with exactly the same name, only the first layer ( in the visual stack order of the layers panel ) will be created. 
 
 ### Why do layers / groups that bleed off the canvas appear as complete assets?
-Assets destined for use in responsive designs will be variably visible depending on the form factor and context they are viewed in. Because of this, Web Assets takes a non-destructive and non-prescriptive approach to asset output, maintaining all the pixel data unless specifically masked out by the user.
+Assets destined for use in responsive designs will be variably visible depending on the form factor and context they are viewed in. Because of this, _Web Assets_ takes a non-destructive and non-prescriptive approach to asset output, maintaining all the pixel data unless specifically masked out by the user.
 
 In order to create and asset that is cropped to the canvas, _Select -> All_ then create a layer or group mask. The bounds of the layer mask will be used to determine how big the asset is.
 
