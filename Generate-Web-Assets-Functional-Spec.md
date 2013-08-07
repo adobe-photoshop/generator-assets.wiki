@@ -64,15 +64,12 @@ When creating assets from unsaved documents, a folder called _Untitled-1-assets_
 The generation of web assets is enabled on a per document basis and is off by default. However, once selected _Generate -> Web Assets_, the plug-in will remember that choice until the user disables web assets ( by selecting  _Generate -> Web Assets_ again ) for that document or disables Generator completely, via the preferences dialog.
 
 ### On uniqueness
-
-Because the Web Assets plug-in creates a direct connection between the tagged layer name and the output file name / type, it is important to create unique names for your assets. If two layers are tagged with exactly the same name, only the first layer ( in the visual stack order of the layers panel ) will be created. 
+Because the _Web Assets_ plug-in creates a direct connection between the tagged layer name and the output file name / type, it is important to create unique names for your assets. If two layers are tagged with exactly the same name, only the first layer ( in the visual stack order of the layers panel ) will be created. 
 
 ### Why do layers / groups that bleed off the canvas appear as complete assets?
-
 Assets destined for use in responsive designs will be variably visible depending on the form factor and context they are viewed in. Because of this, Web Assets takes a non-destructive and non-prescriptive approach to asset output, maintaining all the pixel data unless specifically masked out by the user.
 
 In order to create and asset that is cropped to the canvas, _Select -> All_ then create a layer or group mask. The bounds of the layer mask will be used to determine how big the asset is.
 
 ### Generator scares me and I want it to leave me alone 
-
 To disable Generator for ALL documents, go to _Photoshop -> Preferences -> Plug-ins_ and uncheck "Enable Generator". The _Web Assets_ plug-in will not generate assets until Generator is re-enabled in the Preferences dialog.
