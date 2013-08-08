@@ -5,7 +5,7 @@
 
 ### Overview
 
-For the initial release, most casual users will interact with the Generator technology via the user-facing feature, web asset generation. 
+For the initial release, most users will interact with the Generator technology via the user-facing feature, web asset generation. 
 
 The primary function of this feature is to expedite the creation and update of image assets. By creating a direct connection between the layer(s) that comprise an asset and the output itself, the time-consuming process of asset production can be greatly optimized.
 
