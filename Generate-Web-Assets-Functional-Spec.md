@@ -1,7 +1,7 @@
 ### Status
 
 * [07/30/13] Initial stab, written by Tim Riot.
-* [08/08/13] The 808 state, revised by Tim Riot after feedback from Tom McRae and Yukie Takahashi.
+* [08/08/13] The 808 state, revised by Tim Riot, based on feedback from Tom McRae and Yukie Takahashi.
 
 ### Overview
 
