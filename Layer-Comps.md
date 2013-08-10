@@ -2,7 +2,7 @@
 
 * [08/09/13] Summary of meeting between Tim Riot and Dennis Kehrig
 
-**Should switching to a different layer comp result in an update of the assets in the root of the <PSD>-assets folder or not?**
+**Should switching to a different layer comp affect files in the root of the <PSD>-assets folder or not?**
 
 The conclusion was that it should because the root folder should always represent the state in layers panel at any given time.
 
