@@ -64,15 +64,18 @@ When adding a new comp, the same data as above is included, so Generator could d
 
 When deleting a comp, Photoshop informs us like so:
 
+```
     "comps": [
         {
             "id": 1794309976,
             "removed": true
         }
     ]
+```
 
 When switching to a comp, Photoshop tells us about it, alongside the changes to the layers:
 
+```
     "layers": [
         {
             "id": 2,
@@ -95,14 +98,17 @@ When switching to a comp, Photoshop tells us about it, alongside the changes to 
             "applied": true
         }
     ]
+```
 
 When explicitely switching to "Last Document State", Photoshop tells us so, too:
 
+```
     "comps": [
         {
             "id": 0,
             "applied": true
         }
     ]
+```
 
 However, when modifying the document such that Photoshop switches back to "Last Document State", it doesn't tell us explicitly.
