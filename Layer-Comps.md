@@ -47,6 +47,7 @@ The conclusion was to require users to opt in by naming a comp "foo/", defining 
 
 When opening a document with layer comps, Photoshop includes them in the document info:
 
+```
    "comps": [
         {
             "id": 434155916,
@@ -57,6 +58,7 @@ When opening a document with layer comps, Photoshop includes them in the documen
             "appearance": true
         }
     ]
+```
 
 When adding a new comp, the same data as above is included, so Generator could detect this by seeing that the comp ID is new.
 
