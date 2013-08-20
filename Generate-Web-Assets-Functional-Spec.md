@@ -2,6 +2,8 @@
 
 * [07/30/13] Initial stab, written by Tim Riot.
 * [08/08/13] The 808 state, revised by Tim Riot, based on feedback from Tom McRae and Yukie Takahashi.
+* [08/19/13] Changes to tagging by Tim Riot, based on feedback from Kyoko Itoda and Tom Attix.
+
 
 ### Overview
 
@@ -22,7 +24,7 @@ BASIC
 
 **.png** - Defaults to png 32. Supported flavors include: **.png8**, **.png24**, **.png32**
 
-**.jpg** - Default quality is 8 (or 80). Options include: **.jpg**(1-10), **.jpg**(1-100)
+**.jpg** - Default quality is 8 (or 80%). Options include: **.jpg**(1-10), **.jpg**(1-100%)
 
 **.gif** - Basic alpha transparency, no options
 
@@ -41,7 +43,7 @@ EXTENDED
 
 **____x____** - Dimension-based scaling defaults to pixels, other units include: **px, in, cm, mm**
 
-**____,____** - Commas create multiple files from a single group / layer
+**____,____** - Commas create multiple files from a single group / layer: each tag must be properly formatted with a valid file extension
 
 examples:
 
