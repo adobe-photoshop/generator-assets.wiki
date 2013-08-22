@@ -1,24 +1,25 @@
-### Status
+## Status
 
 * [07/30/13] Initial stab, written by Tim Riot.
 * [08/08/13] The 808 state, revised by Tim Riot, based on feedback from Tom McRae and Yukie Takahashi.
 * [08/19/13] Changes to tagging by Tim Riot, based on feedback from Kyoko Itoda and Tom Attix.
+* [08/22/13] Joel added a whole bunch more examples of good and bad layer names
 
 
-### Overview
+## Overview
 
 For the initial release, most users will interact with the Generator technology via the user-facing feature, web asset generation. 
 
 The primary function of this feature is to expedite the creation and update of image assets. By creating a direct connection between the layer(s) that comprise an asset and the output itself, the time-consuming process of asset production can be greatly optimized.
 
-### Getting started
+## Getting started
 
 1. Open a PSD, taking note of it's location
 2. Select the menu item _File -> Generate -> Web Assets_
 3. Tag layers or layer groups with names that end in any of the standard file extensions ( **.png**, **.jpg**, **.gif** )
 4. Use a file explorer to navigate to the folder where your PSD lives, then open the folder _{PSD name}-assets_ 
 
-### How to tag
+## How to tag
 
 BASIC
 
@@ -53,23 +54,105 @@ examples:
 
 *  `50% kooky.png, 1000% awesome.jpg`
 
-### Where does the output go?
+## Where does the output go?
 
 Assets are generated in a folder called _{PSD name}-assets_ in the same directory as your PSD, once the menu item _Generate -> Web Assets_ is enabled for your document and you've tagged a few layers / groups.
 
 When creating assets from unsaved documents, a folder called _Untitled-1-assets_ will be created on the desktop. Once the document is saved, a new _{PSD name}-assets_ will be created next to the PSD wherever it was saved and _Untitled-1-assets_ will be removed from the desktop.
 
-### Asset generation is controlled on a per document basis
+## Asset generation is controlled on a per document basis
 
 The generation of web assets is enabled on a per document basis and is off by default. However, once selected _Generate -> Web Assets_, the plug-in will remember that choice until the user disables web assets ( by selecting  _Generate -> Web Assets_ again ) for that document or disables Generator completely, via the preferences dialog.
 
-### On uniqueness
+## On uniqueness
 Because the _Web Assets_ plug-in creates a direct connection between the tagged layer name and the output file name / type, it is important to create unique names for your assets. If two layers are tagged with exactly the same name, only the first layer ( in the visual stack order of the layers panel ) will be created. 
 
-### Why do layers / groups that bleed off the canvas appear as complete assets?
+## Why do layers / groups that bleed off the canvas appear as complete assets?
 Assets destined for use in responsive designs will be variably visible depending on the form factor and context they are viewed in. Because of this, _Web Assets_ takes a non-destructive and non-prescriptive approach to asset output, maintaining all the pixel data unless specifically masked out by the user.
 
 In order to create and asset that is cropped to the canvas, _Select -> All_ then create a layer or group mask. The bounds of the layer mask will be used to determine how big the asset is.
 
-### Generator scares me and I want it to leave me alone 
+## Generator scares me and I want it to leave me alone 
 To disable Generator for ALL documents, go to _Photoshop -> Preferences -> Plug-ins_ and uncheck "Enable Generator". The _Web Assets_ plug-in will not generate assets until Generator is re-enabled in the Preferences dialog.
+
+## Exhaustive examples of layer names
+
+### JEPG quality examples
+
+#### Good examples for JPGs with a quality parameter
+* ```foo.jpg-1```
+* ```foo.jpg4```
+* ```foo.jpg-10```
+* ```foo.jpg-1%```
+* ```foo.jpg42%```
+* ```foo.jpg-100%```
+
+#### Bad examples for JPGs with a quality parameter
+* ```foo.jpg-0```
+* ```foo.jpg-11```
+* ```foo.jpg-0%```
+* ```foo.jpg-101%```
+
+
+### PNG quality examples
+
+#### Good examples for PNGs with a quality parameter
+* ```foo.png-8```
+* ```foo.png24```
+* ```foo.png-32```
+
+#### Bad example for a PNG with a quality parameter
+* ```foo.png-42```
+
+
+### Relative scaling examples
+
+#### Good examples for a scale factor
+* ```1% foo.png```
+* ```42% foo.png```
+* ```100% foo.png```
+* ```142% foo.png```
+
+#### Bad examples for a scale factor
+* ```0% foo.png```
+* ```05% foo.png```
+* ```1%foo.png```
+
+
+### Absolute scaling examples
+
+#### Good examples of absolute scaling
+
+* ```100x80 foo.png``` (simple absolute scaling)
+* ```80 x 100px foo.png``` (spaces between lengths)
+* ```4in x100  foo.png``` (mix of units and no units)
+* ```90mm x120cm foo.png``` (mix of different units)
+* ```100x? foo.png``` (wild card)
+* ```?x60in foo.png``` (wild card at beginning)
+
+#### Bad examples of absolute scaling
+
+* ```100x100foo.png``` (no space before file name)
+* ```80x100 60% foo.png``` (mix of absolute and relative scaling)
+* ```50% 80x100 foo.png``` (mix of absolute and relative scaling)
+* ```20in cm x50cm foo.png``` (multiple units)
+* ```30nm x20 nano.png``` (invalid unit)
+
+### Formatting and separating multiple files
+
+#### Good examples
+
+* ```Layer 1.png``` (Space in file name is allowed -- results in a single file called "Layer 1.png")
+* ```Layer 1.png,Layer 2.jpg``` (Comma as separator)
+* ```Layer 1.png,   Layer 2.jpg``` (Comma followed by space(s) as separator)
+* ```Layer 1.png+Layer 2.jpg``` (Plus as separator)
+* ```Layer 1.png  + Layer 2.jpg``` (Plus followed by space(s) as separator)
+
+
+### Putting it all together
+
+```100% Delicious, 42% Layer 1.png24  + 100x100 Layer.jpg-90% , 250% Foo Bar Baz.gif``` results in three files (the "100% Delicious" string is ignored, because it's not a filename):
+
+* Layer 1.png, at 42% scale, as a 24-bit png
+* Layer.jpg, as an absolute size of 100x100 pixels, as a 90% quality jpg
+* Foo Bar Baz.gif, at 250% scale, as a gif. 
