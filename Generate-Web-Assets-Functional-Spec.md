@@ -115,9 +115,6 @@ To disable Generator for ALL documents, go to _Photoshop -> Preferences -> Plug-
 
 #### Bad examples for a scale factor
 * ```0% foo.png```
-* ```05% foo.png```
-* ```1%foo.png```
-
 
 ### Absolute scaling examples
 
