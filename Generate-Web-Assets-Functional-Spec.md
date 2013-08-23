@@ -21,7 +21,7 @@ The primary function of this feature is to expedite the creation and update of i
 
 ## How to tag
 
-BASIC
+### BASIC
 
 **.png** - Defaults to png 32. Supported flavors include: **.png8**, **.png24**, **.png32**
 
@@ -30,7 +30,7 @@ BASIC
 **.gif** - Basic alpha transparency, no options
 
 
-examples:
+#### Basic Tagging Examples
 
 *  `rad.png24`
 
@@ -38,7 +38,7 @@ examples:
 
 *  `oldschool.gif`
 
-EXTENDED
+### EXTENDED
 
 **____%** - Percentage-based scaling
 
@@ -46,9 +46,9 @@ EXTENDED
 
 **____,____** - Commas create multiple files from a single group / layer: each tag must be properly formatted with a valid file extension
 
-examples:
+#### Extended Tagging Examples
 
-*  `200% gorilla.png`
+*  `200% gorilla.png` (
 
 *  `300 x 200 disproportionate.jpg` _or_ `50in x 10in gargantuan.png`
 
@@ -77,7 +77,7 @@ To disable Generator for ALL documents, go to _Photoshop -> Preferences -> Plug-
 
 ## Exhaustive examples of layer names
 
-### JEPG quality examples
+### JPEG quality examples
 
 #### Good examples for JPGs with a quality parameter
 * ```foo.jpg-1```
