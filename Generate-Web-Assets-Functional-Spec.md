@@ -48,7 +48,7 @@ The primary function of this feature is to expedite the creation and update of i
 
 #### Extended Tagging Examples
 
-*  `200% gorilla.png` (
+*  `200% gorilla.png`
 
 *  `300 x 200 disproportionate.jpg` _or_ `50in x 10in gargantuan.png`
 
