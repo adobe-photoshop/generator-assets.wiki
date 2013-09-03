@@ -25,7 +25,7 @@ The primary function of this feature is to expedite the creation and update of i
 
 **.png** - Defaults to png 32. Supported flavors include: **.png8**, **.png24**, **.png32**
 
-**.jpg** - Default quality is 8 (or 80%). Options include: **.jpg**(1-10), **.jpg**(1-100%)
+**.jpg** - Default quality is 9 (or 90%). Options include: **.jpg**(1-10), **.jpg**(1-100%)
 
 **.gif** - Basic alpha transparency, no options
 
@@ -42,7 +42,7 @@ The primary function of this feature is to expedite the creation and update of i
 
 **____%** - Percentage-based scaling
 
-**____x____** - Dimension-based scaling defaults to pixels, other units include: **px, in, cm, mm**
+**____ x ____** - Dimension-based scaling defaults to pixels, other units include: **px, in, cm, mm**
 
 **____,____** - Commas create multiple files from a single group / layer: each tag must be properly formatted with a valid file extension
 
