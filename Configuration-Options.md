@@ -2,6 +2,7 @@ This plugin supports the following configuration options:
 
 * **svg-enabled:** Whether or not to allow experimental creation of SVG assets _(default: false)_
 * **webp-enabled:** Whether or not to allow experimental creation of WEBP assets (only available on Mac OS, currently) _(default: false)_
+* **use-smart-scaling:** Use Photoshop's "smart" scaling to scale layer, which (confusingly) means that stroke effects (e.g. rounded rect corners) are *not* scaled. _(default: false)_
 
 ## Default configuration
 
@@ -10,7 +11,8 @@ This plugin supports the following configuration options:
     // ...
     "generator-assets":  { 
         "svg-enabled": false,
-        "webp-enabled": false
+        "webp-enabled": false,
+        "use-smart-scaling": false
     }
     /// ...
 }
