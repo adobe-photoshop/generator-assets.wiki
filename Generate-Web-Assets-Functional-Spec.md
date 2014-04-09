@@ -4,6 +4,7 @@
 * [08/08/13] The 808 state, revised by Tim Riot, based on feedback from Tom McRae and Yukie Takahashi.
 * [08/19/13] Changes to tagging by Tim Riot, based on feedback from Kyoko Itoda and Tom Attix.
 * [08/22/13] Joel added a whole bunch more examples of good and bad layer names
+* [04/09/14] Ian added information about new features slated for Photoshop 15.
 
 
 ## Overview
@@ -100,6 +101,7 @@ To disable Generator for ALL documents, go to _Photoshop -> Preferences -> Plug-
 * ```foo.png-8```
 * ```foo.png24```
 * ```foo.png-32```
+* ```foo.png24a``` (`24a` quality on PNG is the same as `32`)
 
 #### Bad example for a PNG with a quality parameter
 * ```foo.png-42```
@@ -112,6 +114,7 @@ To disable Generator for ALL documents, go to _Photoshop -> Preferences -> Plug-
 * ```42% foo.png```
 * ```100% foo.png```
 * ```142% foo.png```
+* ```33.33% foo.png```
 
 #### Bad examples for a scale factor
 * ```0% foo.png```
@@ -153,3 +156,31 @@ To disable Generator for ALL documents, go to _Photoshop -> Preferences -> Plug-
 * Layer 1.png, at 42% scale, as a 24-bit png
 * Layer.jpg, as an absolute size of 100x100 pixels, as a 90% quality jpg
 * Foo Bar Baz.gif, at 250% scale, as a gif. 
+
+## Default asset specifications
+
+In Photoshop 15, it is possible to specify document-wide default asset specifications using the `default` keyword. This changes the manner in which assets are generated throughout the document. 
+
+Suppose you are working in a document named `test.psd` that has layer with a name like ```foo.png```. As an example of how to use default asset specifications in `test.psd`, create an empty layer anywhere in the document with the following name:
+
+* ```default hi-res/```
+
+The default layer here specifies that all assets should be generated into a subfolder called `hi-res`. So the resulting generated asset will be at `test-assets/hi-res/foo.png`.
+
+Next, change the default layer name to the following: 
+
+* ```default hi-res/@2x```
+
+This default layer specifies both a subfolder into which assets should be generated *and* a filename suffix. So the result generated asset will now be at `test-assets/hi-res/foo@2x.png`.
+
+Besides subfolders and filename suffixes, it's also possible to specify relative scaling factors with default layers. As an example, change the default layer name to the following:
+
+* ```default 50% lo-res/```
+
+This specifies both that assets should generated into the `lo-res` subfolder---in this case, `test-assets/lo-res/foo.png`---and also that they should be scaled down to half size.
+
+Finally, just as with regular layer asset specifications, it's possible to combine multiple default asset specifications using the `+` or `,` operators. As an example, we can use a pair of default specifications (in a single layer name) to indicate that, for each specified layer asset, a high-resolution asset should be generated with an `@2x` suffix into the `hi-res` subfolder, and a low-resolution asset should be generated without a suffix into the `lo-res` subfolder:
+
+* ```default hi-res/@2x + 50% lo-res/```
+
+This results in the generation of `test-assets/hi-res/foo@2x.png` and `test-assets/lo-res/foo.png`, the latter of which is half size.
