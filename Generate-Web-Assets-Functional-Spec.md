@@ -39,6 +39,8 @@ The primary function of this feature is to expedite the creation and update of i
 
 *  `oldschool.gif`
 
+*  `subfolder/bbq.jpg`
+
 ### EXTENDED
 
 **____%** - Percentage-based scaling
@@ -53,13 +55,15 @@ The primary function of this feature is to expedite the creation and update of i
 
 *  `300 x 200 disproportionate.jpg` _or_ `50in x 10in gargantuan.png`
 
-*  `50% kooky.png, 1000% awesome.jpg`
+*  `50% little/kooky.png, 1000% big/awesome.jpg`
 
 ## Where does the output go?
 
 Assets are generated in a folder called _{PSD name}-assets_ in the same directory as your PSD, once the menu item _Generate -> Web Assets_ is enabled for your document and you've tagged a few layers / groups.
 
 When creating assets from unsaved documents, a folder called _Untitled-1-assets_ will be created on the desktop. Once the document is saved, a new _{PSD name}-assets_ will be created next to the PSD wherever it was saved and _Untitled-1-assets_ will be removed from the desktop.
+
+If you specify that an asset should be generated into a subfolder, the subfolder will be created directly within the document's assets folder as described above.
 
 ## Asset generation is controlled on a per document basis
 
@@ -151,11 +155,11 @@ To disable Generator for ALL documents, go to _Photoshop -> Preferences -> Plug-
 
 ### Putting it all together
 
-```100% Delicious, 42% Layer 1.png24  + 100x100 Layer.jpg-90% , 250% Foo Bar Baz.gif``` results in three files (the "100% Delicious" string is ignored, because it's not a filename):
+```100% Delicious, 42% Layer 1.png24  + 100x100 Layer.jpg-90% , 250% Quux/Foo Bar Baz.gif``` results in three files (the "100% Delicious" string is ignored, because it's not a filename):
 
 * Layer 1.png, at 42% scale, as a 24-bit png
 * Layer.jpg, as an absolute size of 100x100 pixels, as a 90% quality jpg
-* Foo Bar Baz.gif, at 250% scale, as a gif. 
+* Foo Bar Baz.gif in subfolder Quux, at 250% scale, as a gif. 
 
 ## Default asset specifications
 
