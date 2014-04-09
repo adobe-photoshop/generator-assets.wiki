@@ -181,7 +181,7 @@ Besides subfolders and filename suffixes, it's also possible to specify relative
 
 * ```default 50% lo-res/```
 
-This specifies both that assets should generated into the `lo-res` subfolder---in this case, `test-assets/lo-res/foo.png`---and also that they should be scaled down to half size.
+This specifies both that assets should generated into the `lo-res` subfolder---in this case, `test-assets/lo-res/foo.png`---and also that they should be scaled down to half size. Default scaling factors can be overridden by explicitly specifying scaling factors on individual layer names. So if there is a another layer with a name like `25% bar.jpg`, those assets will still be generated at 25% scale instead of the default 50% scale. 
 
 Finally, just as with regular layer asset specifications, it's possible to combine multiple default asset specifications using the `+` or `,` operators. As an example, we can use a pair of default specifications (in a single layer name) to indicate that, for each specified layer asset, a high-resolution asset should be generated with an `@2x` suffix into the `hi-res` subfolder, and a low-resolution asset should be generated without a suffix into the `lo-res` subfolder:
 
