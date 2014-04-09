@@ -169,7 +169,7 @@ Suppose you are working in a document named `test.psd` that has layer with a nam
 
 * ```default hi-res/```
 
-The default layer here specifies that all assets should be generated into a subfolder called `hi-res`. So the resulting generated asset will be at `test-assets/hi-res/foo.png`.
+The default layer here specifies that all assets should be generated into a subfolder called `hi-res`. (Don't forget the trailing slash!) So the resulting generated asset will be at `test-assets/hi-res/foo.png`.
 
 Next, change the default layer name to the following: 
 
