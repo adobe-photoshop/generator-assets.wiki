@@ -4,6 +4,7 @@ This plugin supports the following configuration options:
 * **webp-enabled:** Whether or not to allow experimental creation of WEBP assets (only available on Mac OS, currently) _(default: false)_
 * **use-smart-scaling:** Use Photoshop's "smart" scaling to scale layer, which (confusingly) means that stroke effects (e.g. rounded rect corners) are *not* scaled. _(default: false)_
 * **include-ancestor-masks** Cause exported layer to be clipped by any ancestor masks that are visible _(default: false)_
+* **allow-dither** Force the use of dithering when converting to 8-bit RGB in cases where the conversion would be lossy. The assets plug-in is not affected by the dithering settings in Photoshop's "Color Settings" dialog (under the "Edit" menu). By default, dithering is off. Setting this to true forces it to be on (again, regardless of Photoshop's color settings). _(default: false)_
 
 ## Default configuration
 
@@ -14,8 +15,9 @@ This plugin supports the following configuration options:
         "svg-enabled": false,
         "webp-enabled": false,
         "use-smart-scaling": false,
-        "include-ancestor-masks": false
+        "include-ancestor-masks": false,
+        "allow-dither": false
     }
-    /// ...
+    // ...
 }
 ```
