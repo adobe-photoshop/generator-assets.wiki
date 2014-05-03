@@ -17,7 +17,8 @@ This plugin supports the following configuration options:
         "webp-enabled": false,
         "use-smart-scaling": false,
         "include-ancestor-masks": false,
-        "allow-dither": false
+        "allow-dither": false,
+        "interpolation-type": undefined
     }
     // ...
 }
