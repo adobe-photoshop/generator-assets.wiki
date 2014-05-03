@@ -5,7 +5,7 @@ This plugin supports the following configuration options:
 * **use-smart-scaling:** Use Photoshop's "smart" scaling to scale layer, which (confusingly) means that stroke effects (e.g. rounded rect corners) are *not* scaled. _(default: false)_
 * **include-ancestor-masks** Cause exported layer to be clipped by any ancestor masks that are visible _(default: false)_
 * **allow-dither** Force the use of dithering when converting to 8-bit RGB in cases where the conversion would be lossy. The assets plug-in is not affected by the dithering settings in Photoshop's "Color Settings" dialog (under the "Edit" menu). By default, dithering is off. Setting this to true forces it to be on (again, regardless of Photoshop's color settings). _(default: false)_
-* **interpolation-type** Force Photoshop to use the given interpolation method when scaling pixmaps. If defined, should take the value of one of the `INTERPOLATION` constants defined in [Generator core](https://github.com/adobe-photoshop/generator-core/blob/master/lib/generator.js). Otherwise, Photoshop's default interpolation is used.  
+* **interpolation-type** Force Photoshop to use the given interpolation method when scaling pixmaps. If defined, should take the value of one of the `INTERPOLATION` constants defined in [Generator core](https://github.com/adobe-photoshop/generator-core/blob/master/lib/generator.js): `nearestNeighbor`, `bilinear`, `bicubic`, `bicubicSmoother`, `bicubicSharper`, `bicubicAutomatic`, `preserveDetailsUpscale` or `automaticInterpolation`. Otherwise, Photoshop's default interpolation is used.  
 
 ## Default configuration
 
