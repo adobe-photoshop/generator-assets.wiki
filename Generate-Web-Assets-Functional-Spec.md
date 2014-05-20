@@ -5,6 +5,7 @@
 * [08/19/13] Changes to tagging by Tim Riot, based on feedback from Kyoko Itoda and Tom Attix.
 * [08/22/13] Joel added a whole bunch more examples of good and bad layer names
 * [04/09/14] Ian added information about new features slated for Photoshop 15.
+* [05/20/14] Joel added information about how layer visibility is handled. 
 
 
 ## Overview
@@ -64,6 +65,19 @@ Assets are generated in a folder called _{PSD name}-assets_ in the same director
 When creating assets from unsaved documents, a folder called _Untitled-1-assets_ will be created on the desktop. Once the document is saved, a new _{PSD name}-assets_ will be created next to the PSD wherever it was saved and _Untitled-1-assets_ will be removed from the desktop.
 
 If you specify that an asset should be generated into a subfolder, the subfolder will be created directly within the document's assets folder as described above.
+
+## What happens with layers that are invisible?
+
+In Generator, we follow this simple rule: If a layer is invisible, it is *not* included in composites for parent layers. However, if a *tagged* layer is invisible, we still generate that layer as follows: We pretend it is visible and then, for any child layers, we determine their visibility appropriately (i.e. if the child layer would initially be invisible when the user made the parent layer visible, then we leave it invisible in the composite).
+
+So, if you had a layer structure like this:
+
+* Foo.png (invisible)
+  * Layer A (invisible even if layer "Foo.png" were visible)
+  * Layer B (visible if layer "Foo.png" were visible)
+  * Bar.png (invisible even if layer "Foo.png" were visible)
+
+Then you would get two files generated. The file `Foo.png` would include only the content on the layer named "Layer B". The file `Bar.png` would include only the content on the layer named "Bar.png".
 
 ## Asset generation is controlled on a per document basis
 
