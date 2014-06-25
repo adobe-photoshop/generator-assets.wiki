@@ -17,7 +17,7 @@ The primary function of this feature is to expedite the creation and update of i
 ## Getting started
 
 1. Open a PSD, taking note of it's location
-2. Select the menu item _File -> Generate -> Web Assets_
+2. Select the menu item _File -> Generate -> Image Assets_
 3. Tag layers or layer groups with names that end in any of the standard file extensions ( **.png**, **.jpg**, **.gif** )
 4. Use a file explorer to navigate to the folder where your PSD lives, then open the folder _{PSD name}-assets_ 
 
