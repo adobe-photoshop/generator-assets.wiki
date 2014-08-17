@@ -9,6 +9,7 @@ This plugin supports the following configuration options:
 * **use-psd-smart-object-pixel-scaling** When set to `true`, force Photoshop to scale PSD smart objects in pixel space. In PS <= 15.0, PSD smart objects were always scaled in pixel space, which led to fuzzy vectors. In PS >= 15.1, PSD smart objects will by default be scaled in a vector-preserving way. This option forces the old behavior.
 * **use-pngquant** When set to `true`, use [pngquant](http://pngquant.org/) for compression of 8-bit PNGs instead of ImageMagick's convert. This only applies to assets with the `.png8` tag. _(default: false)_
 * **base-directory** When set, place all `documentname-assets` folders inside the specified `base-directory` path. Note that `base-directory` should be an absolute path (e.g. `/Users/jbrandt/Desktop` on Mac). If the path is relative, it will be resolved relative to the system root, which is likely not what the user wants. (And, will likely lead to permission errors.) _(default: undefined)_
+* **convert-color-space** When set to `true`, performs a color conversion on the pixels before they are sent to Generator. The color is converted to the working RGB profile (specified for the document in PS). By default (when this setting is false), the "raw" RGB data is sent, which is what is usually desired. _(default: false)_
 
 ## Default configuration
 
@@ -24,7 +25,8 @@ This plugin supports the following configuration options:
         "interpolation-type": undefined,
         "use-psd-smart-object-pixel-scaling": false,
         "use-pngquant": false,
-        "base-directory": undefined
+        "base-directory": undefined,
+        "convert-color-space": false
     }
     // ...
 }
