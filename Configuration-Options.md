@@ -2,6 +2,7 @@ This plugin supports the following configuration options:
 
 * **svg-enabled:** Whether or not to allow experimental creation of SVG assets _(default: true)_
 * **svgomg-enabled:** Whether or not to use the experimental [svgObjectModelGenerator](https://github.com/adobe-research/svgObjectModelGenerator) library for creation of SVG assets.  Requires svg-enabled to be set to true. _(default: false)_
+* **css-enabled:** Whether to expose the experimental 'Copy Layer CSS To Clipboard' menu option. _(default: false)_
 * **webp-enabled:** Whether or not to allow experimental creation of WEBP assets (only available on Mac OS, currently) _(default: false)_
 * **use-smart-scaling:** Use Photoshop's "smart" scaling to scale layer, which (confusingly) means that stroke effects (e.g. rounded rect corners) are *not* scaled. _(default: false)_
 * **include-ancestor-masks** Cause exported layer to be clipped by any ancestor  masks that are visible. (ancestor meaning any group layers that contain the layer). Also incorporates the ancestor layer styling ie. group fx, blend mode, opacity, etc.  _(default: false)_
