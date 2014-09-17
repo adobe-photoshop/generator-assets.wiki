@@ -1,7 +1,7 @@
 This plugin supports the following configuration options:
 
 * **svg-enabled:** Whether or not to allow experimental creation of SVG assets _(default: true)_
-* **svgomg-enabled:** Whether or not to use the experimental [svgObjectModelGenerator](https://github.com/adobe-research/svgObjectModelGenerator) library for creation of SVG assets.  Requires svg-enabled to be set to true. _(default: false)_
+* **svgomg-enabled:** If true (the default), use the experimental [svgObjectModelGenerator](https://github.com/adobe-research/svgObjectModelGenerator) library for creation of SVG assets. If false, use the built in JSX implementation.  Requires svg-enabled to be set to true. _(default: true)_
 * **css-enabled:** Whether to expose the experimental 'Copy Layer CSS To Clipboard' menu option. _(default: false)_
 * **webp-enabled:** Whether or not to allow experimental creation of WEBP assets (only available on Mac OS, currently) _(default: false)_
 * **use-smart-scaling:** Use Photoshop's "smart" scaling to scale layer, which (confusingly) means that stroke effects (e.g. rounded rect corners) are *not* scaled. _(default: false)_
