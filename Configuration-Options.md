@@ -8,7 +8,7 @@ This plugin supports the following configuration options:
 * **include-ancestor-masks** Cause exported layer to be clipped by any ancestor  masks that are visible. (ancestor meaning any group layers that contain the layer). Also incorporates the ancestor layer styling ie. group fx, blend mode, opacity, etc.  _(default: false)_
 * **allow-dither** Force the use of dithering when converting to 8-bit RGB in cases where the conversion would be lossy. The assets plug-in is not affected by the dithering settings in Photoshop's "Color Settings" dialog (under the "Edit" menu). By default, dithering is off. Setting this to true forces it to be on (again, regardless of Photoshop's color settings). _(default: false)_
 * **interpolation-type** Force Photoshop to use the given interpolation method when scaling pixmaps. If defined, should take the value of one of the `INTERPOLATION` constants defined in [Generator core](https://github.com/adobe-photoshop/generator-core/blob/master/lib/generator.js): `nearestNeighbor`, `bilinear`, `bicubic`, `bicubicSmoother`, `bicubicSharper`, `bicubicAutomatic`, `preserveDetailsUpscale` or `automaticInterpolation`. Otherwise, Photoshop's default interpolation is used.
-* **use-psd-smart-object-pixel-scaling** When set to `true`, force Photoshop to scale PSD smart objects in pixel space. In PS <= 15.0, PSD smart objects were always scaled in pixel space, which led to fuzzy vectors. In PS >= 15.1, PSD smart objects will by default be scaled in a vector-preserving way. This option forces the old behavior.
+* **use-psd-smart-object-pixel-scaling** When set to `true`, force Photoshop to scale PSD smart objects in pixel space. In PS <= 15.0, PSD smart objects were always scaled in pixel space, which led to fuzzy vectors. In PS >= 15.1, PSD smart objects will by default be scaled in a vector-preserving way. This option forces the old behavior. _(default: false)_
 * **use-pngquant** When set to `true`, use [pngquant](http://pngquant.org/) for compression of 8-bit PNGs instead of ImageMagick's convert. This only applies to assets with the `.png8` tag. _(default: false)_
 * **base-directory** When set, place all `documentname-assets` folders inside the specified `base-directory` path. Note that `base-directory` should be an absolute path (e.g. `/Users/jbrandt/Desktop` on Mac). If the path is relative, it will be resolved relative to the system root, which is likely not what the user wants. (And, will likely lead to permission errors.) _(default: undefined)_
 * **convert-color-space** When set to `true`, performs a color conversion on the pixels before they are sent to Generator. The color is converted to the working RGB profile (specified for the document in PS). By default (when this setting is false), the "raw" RGB data is sent, which is what is usually desired. _(default: false)_
@@ -20,7 +20,7 @@ This plugin supports the following configuration options:
     // ...
     "generator-assets":  { 
         "svg-enabled": true,
-        "svgomg-enabled": false,
+        "svgomg-enabled": true,
         "webp-enabled": false,
         "use-smart-scaling": false,
         "include-ancestor-masks": false,
