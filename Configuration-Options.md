@@ -13,6 +13,10 @@ This plugin supports the following configuration options:
 * **base-directory** When set, place all `documentname-assets` folders inside the specified `base-directory` path. Note that `base-directory` should be an absolute path (e.g. `/Users/jbrandt/Desktop` on Mac). If the path is relative, it will be resolved relative to the system root, which is likely not what the user wants. (And, will likely lead to permission errors.) _(default: undefined)_
 * **convert-color-space** When set to `true`, performs a color conversion on the pixels before they are sent to Generator. The color is converted to the working RGB profile (specified for the document in PS). By default (when this setting is false), the "raw" RGB data is sent, which is what is usually desired. _(default: false)_
 
+## Generator Config panel
+
+A free Panel extension is available from the [Adobe Add-ons web site](https://creative.adobe.com/addons/products/2274).  This panel provides checkboxes and menus for the various options, updates the configuration file, and re-starts Generator with the new configuration.
+
 ## Default configuration
 
 ```js
