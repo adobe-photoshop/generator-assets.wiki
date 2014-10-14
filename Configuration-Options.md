@@ -15,7 +15,7 @@ This plugin supports the following configuration options:
 
 ## Generator Config panel
 
-A free Panel extension is available from the [Adobe Add-ons web site](https://creative.adobe.com/addons/products/2274).  This panel provides checkboxes and menus for the various options, updates the configuration file, and re-starts Generator with the new configuration.
+A free extension panel is available from the [Adobe Add-ons web site](https://creative.adobe.com/addons/products/2274).  This panel provides checkboxes and menus for the various options, updates the configuration file, and re-starts Generator with the new configuration.
 
 ## Default configuration
 
