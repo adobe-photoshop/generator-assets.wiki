@@ -17,6 +17,7 @@ This plugin supports the following configuration options:
 
 A free extension panel is available from the [Adobe Add-ons web site](https://creative.adobe.com/addons/products/2274).  This panel provides checkboxes and menus for the various options, updates the configuration file, and re-starts Generator with the new configuration.
 
+![](https://github.com/adobe-photoshop/generator-panels/blob/master/screenshots/GeneratorConfig.png)
 ## Default configuration
 
 ```js
