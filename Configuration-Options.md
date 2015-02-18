@@ -1,4 +1,4 @@
-This plugin supports the following configuration options:
+The Generator Assets plugin for Generator supports the following configuration options:
 
 * **svg-enabled:** Whether or not to allow experimental creation of SVG assets _(default: true)_
 * **svgomg-enabled:** If true (the default), use the experimental [svgObjectModelGenerator](https://github.com/adobe-research/svgObjectModelGenerator) library for creation of SVG assets. If false, use the built in JSX implementation.  Requires svg-enabled to be set to true. _(default: true)_
