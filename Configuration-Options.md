@@ -12,6 +12,7 @@ The Generator Assets plugin for Generator supports the following configuration o
 * **use-pngquant** When set to `true`, use [pngquant](http://pngquant.org/) for compression of 8-bit PNGs instead of ImageMagick's convert. This only applies to assets with the `.png8` tag. _(default: false)_
 * **base-directory** When set, place all `documentname-assets` folders inside the specified `base-directory` path. Note that `base-directory` should be an absolute path (e.g. `/Users/jbrandt/Desktop` on Mac). If the path is relative, it will be resolved relative to the system root, which is likely not what the user wants. (And, will likely lead to permission errors.) _(default: undefined)_
 * **convert-color-space** When set to `true`, performs a color conversion on the pixels before they are sent to Generator. The color is converted to the working RGB profile (specified for the document in PS). By default (when this setting is false), the "raw" RGB data is sent, which is what is usually desired. _(default: false)_
+* **embed-icc-profile** When true, fetch the color profile of the PSD and embed it in the output file. Requires **use-flight**.  _(default: false)_
 
 ## Generator Config panel
 
