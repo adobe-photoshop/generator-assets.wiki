@@ -16,6 +16,8 @@ The Generator Assets plugin for Generator supports the following configuration o
 * **use-flite** Use FLITE transcoder instead of ImageMagick _(default: false)_
 * **embed-icc-profile** When true, fetch the color profile of the PSD and embed it in the output file. Requires **use-flite**.  _(default: false)_
 * **use-jpg-encoding** Either "optimal" or "precomputed" to override default huffman coding.  Requires **use-flite**.  _(default: null)_
+* **clip-all-images-to-document-bounds** Indicates whether exported assets should get clipped to the document bounds or not _(default: true)_
+* **clip-all-images-to-artboard-bounds** Indicates whether exported assets should get clipped to the artboard bounds or not (for layers that are inside an artboard) _(default: true)_
 
 ## Generator Config panel
 
