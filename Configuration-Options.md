@@ -4,6 +4,7 @@ The Generator Assets plugin for Generator supports the following configuration o
 * **svgomg-enabled:** If true (the default), use the experimental [svgObjectModelGenerator](https://github.com/adobe-research/svgObjectModelGenerator) library for creation of SVG assets. If false, use the built in JSX implementation.  Requires svg-enabled to be set to true. _(default: true)_
 * **css-enabled:** Whether to expose the experimental 'Copy Layer CSS To Clipboard' menu option. _(default: false)_
 * **webp-enabled:** Whether or not to allow experimental creation of WEBP assets (only available on Mac OS, currently) _(default: false)_
+* **webp-lossless:** Use lossless compression for webp format. _(default: false)_
 * **use-smart-scaling:** Use Photoshop's "smart" scaling to scale layer, which (confusingly) means that stroke effects (e.g. rounded rect corners) are *not* scaled. _(default: false)_
 * **include-ancestor-masks** Cause exported layer to be clipped by any ancestor  masks that are visible. (ancestor meaning any group layers that contain the layer). Also incorporates the ancestor layer styling ie. group fx, blend mode, opacity, etc.  _(default: false)_
 * **allow-dither** Force the use of dithering when converting to 8-bit RGB in cases where the conversion would be lossy. The assets plug-in is not affected by the dithering settings in Photoshop's "Color Settings" dialog (under the "Edit" menu). By default, dithering is off. Setting this to true forces it to be on (again, regardless of Photoshop's color settings). _(default: false)_
