@@ -19,6 +19,7 @@ The Generator Assets plugin for Generator supports the following configuration o
 * **clip-all-images-to-document-bounds** Indicates whether exported assets should get clipped to the document bounds or not _(default: true)_
 * **clip-all-images-to-artboard-bounds** Indicates whether exported assets should get clipped to the artboard bounds or not (for layers that are inside an artboard) _(default: true)_
 * **mask-adds-padding** Indicates whether layer and vector masks that are larget than the layer size should add padding to the exported image _(default: true)_
+* **expand-max-dimensions** Allow slightly larger max dimensions.  If false, uses static max dimensions.  _(default: false)_
 
 ## Generator Config panel
 
