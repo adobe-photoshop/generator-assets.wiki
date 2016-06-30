@@ -27,7 +27,7 @@ The Generator Assets plugin for Generator supports the following configuration o
 A free extension panel is available from the [Adobe Add-ons web site](https://creative.adobe.com/addons/products/2274).  This panel provides checkboxes and menus for the various options, updates the configuration file, and re-starts Generator with the new configuration. The panel is [open source](https://github.com/adobe-photoshop/generator-panels).
 
 ![](https://github.com/adobe-photoshop/generator-panels/blob/master/screenshots/GeneratorConfig.png)
-## Default configuration
+## Sample configuration
 
 ```js
 {
