@@ -33,17 +33,25 @@ A free extension panel is available from the [Adobe Add-ons web site](https://cr
 {
     // ...
     "generator-assets":  { 
-        "svg-enabled": true,
-        "svgomg-enabled": true,
-        "webp-enabled": false,
-        "use-smart-scaling": false,
-        "include-ancestor-masks": false,
-        "allow-dither": false,
-        "interpolation-type": undefined,
-        "use-psd-smart-object-pixel-scaling": false,
-        "use-pngquant": false,
-        "base-directory": undefined,
-        "convert-color-space": false
+	"svg-enabled":true,
+	"svgomg-enabled":true,
+	"css-enabled":false,
+	"use-smart-scaling":false,
+	"include-ancestor-masks":false,
+	"allow-dither":false,
+	"use-psd-smart-object-pixel-scaling":false,
+	"use-pngquant":true,
+	"convert-color-space":false,
+	"use-flite":true,
+	"embed-icc-profile":true,
+	"clip-all-images-to-document-bounds":true,
+	"clip-all-images-to-artboard-bounds":true,
+	"mask-adds-padding":true,
+	"expand-max-dimensions":false,
+	"webp-enabled":false,
+	"interpolation-type":"bicubicAutomatic",
+	"icc-profile":"sRGB IEC61966-2.1",
+	"use-jpg-encoding":"optimal"
     }
     // ...
 }
