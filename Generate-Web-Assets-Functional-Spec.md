@@ -46,9 +46,9 @@ The primary function of this feature is to expedite the creation and update of i
 
 **____%** - Percentage-based scaling
 
-**____ x ____** - Dimension-based scaling defaults to pixels, other units include: **px, in, cm, mm**
+**____** **x** **____** - Dimension-based scaling defaults to pixels, other units include: **px, in, cm, mm**
 
-**____,____** - Commas create multiple files from a single group / layer: each tag must be properly formatted with a valid file extension
+**____**__,__ **____** - Commas create multiple files from a single group / layer: each tag must be properly formatted with a valid file extension
 
 #### Extended Tagging Examples
 
@@ -86,10 +86,10 @@ The generation of image assets is enabled on a per document basis and is off by 
 ## On uniqueness
 Because the _Image Assets_ plug-in creates a direct connection between the tagged layer name and the output file name / type, it is important to create unique names for your assets. If two layers are tagged with exactly the same name, only the first layer ( in the visual stack order of the layers panel ) will be created. 
 
-## Why do layers and groups that bleed off the canvas appear as complete assets?
-Assets destined for use in responsive designs will be variably visible depending on the form factor and context they are viewed in. Because of this, _Image Assets_ takes a non-destructive and non-prescriptive approach to asset output, maintaining all the pixel data unless specifically masked out by the user.
+## How can I get layers and groups that bleed off the canvas to appear as complete assets?
+Set configuration options clip-all-images-to-document-bounds and clip-all-images-to-artboard-bounds to `false` via a Generator Config file.  Assets that extend beyond the dimensions of the canvas will now be exported at their full size.
 
-In order to create an asset that is cropped to the canvas, _Select -> All_ then create a mask for the asset's layer or group. The bounds of the mask will be used to determine the output dimensions of the asset.  Keep in mind that a group mask will not affect that group's children without the include-ancestor-masks option enabled via a Generator Config file.
+To selectively create an asset that is cropped to the canvas with the above options set, _Select -> All_ then create a mask for the asset's layer or group. The bounds of the mask will be used to determine the output dimensions of the asset.  Keep in mind that a group mask will not affect that group's children without the include-ancestor-masks option enabled.
 
 ## Generator scares me and I want it to leave me alone 
 To disable Generator for ALL documents, go to _Photoshop -> Preferences -> Plug-ins_ and uncheck "Enable Generator". The _Image Assets_ plug-in will not generate assets until Generator is re-enabled in the Preferences dialog.
@@ -177,7 +177,7 @@ To disable Generator for ALL documents, go to _Photoshop -> Preferences -> Plug-
 
 ## Default asset specifications
 
-In Photoshop 15, it is possible to specify document-wide default asset specifications using the `default` keyword. This changes the manner in which assets are generated throughout the document. 
+From Photoshop 15, it is possible to specify document-wide default asset specifications using the `default` keyword. This changes the manner in which assets are generated throughout the document. 
 
 Suppose you are working in a document named `test.psd` that has a layer with a name like ```foo.png```. As an example of how to use default asset specifications in `test.psd`, create an empty layer anywhere in the document with the following name:
 
