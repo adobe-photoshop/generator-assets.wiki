@@ -10,7 +10,7 @@
 
 ## Overview
 
-For the initial release, most users will interact with the Generator technology via the user-facing feature, web asset generation. 
+For the initial release, most users will interact with the Generator technology via the user-facing feature, image asset generation. 
 
 The primary function of this feature is to expedite the creation and update of image assets. By creating a direct connection between the layer(s) that comprise an asset and the output itself, the time-consuming process of asset production can be greatly optimized.
 
@@ -60,7 +60,7 @@ The primary function of this feature is to expedite the creation and update of i
 
 ## Where does the output go?
 
-Assets are generated in a folder called _{PSD name}-assets_ in the same directory as your PSD, once the menu item _Generate -> Web Assets_ is enabled for your document and you've tagged a few layers / groups.
+Assets are generated in a folder called _{PSD name}-assets_ in the same directory as your PSD, once the menu item _Generate -> Image Assets_ is enabled for your document and you've tagged a few layers / groups.
 
 When creating assets from unsaved documents, a folder called _Untitled-1-assets_ will be created on the desktop. Once the document is saved, a new _{PSD name}-assets_ will be created next to the PSD wherever it was saved and _Untitled-1-assets_ will be removed from the desktop.
 
@@ -81,18 +81,18 @@ Then you would get two files generated. The file `Foo.png` would include only th
 
 ## Asset generation is controlled on a per document basis
 
-The generation of web assets is enabled on a per document basis and is off by default. However, once selected _Generate -> Web Assets_, the plug-in will remember that choice until the user disables web assets ( by selecting  _Generate -> Web Assets_ again ) for that document or disables Generator completely, via the preferences dialog.
+The generation of image assets is enabled on a per document basis and is off by default. However, once the user selects _Generate -> Image Assets_, the plug-in will remember that choice until the user disables image assets ( by selecting  _Generate -> Image Assets_ again ) for that document or disables Generator completely, via the preferences dialog.
 
 ## On uniqueness
-Because the _Web Assets_ plug-in creates a direct connection between the tagged layer name and the output file name / type, it is important to create unique names for your assets. If two layers are tagged with exactly the same name, only the first layer ( in the visual stack order of the layers panel ) will be created. 
+Because the _Image Assets_ plug-in creates a direct connection between the tagged layer name and the output file name / type, it is important to create unique names for your assets. If two layers are tagged with exactly the same name, only the first layer ( in the visual stack order of the layers panel ) will be created. 
 
-## Why do layers / groups that bleed off the canvas appear as complete assets?
-Assets destined for use in responsive designs will be variably visible depending on the form factor and context they are viewed in. Because of this, _Web Assets_ takes a non-destructive and non-prescriptive approach to asset output, maintaining all the pixel data unless specifically masked out by the user.
+## Why do layers and groups that bleed off the canvas appear as complete assets?
+Assets destined for use in responsive designs will be variably visible depending on the form factor and context they are viewed in. Because of this, _Image Assets_ takes a non-destructive and non-prescriptive approach to asset output, maintaining all the pixel data unless specifically masked out by the user.
 
-In order to create and asset that is cropped to the canvas, _Select -> All_ then create a layer or group mask. The bounds of the layer mask will be used to determine how big the asset is.
+In order to create an asset that is cropped to the canvas, _Select -> All_ then create a mask for the asset's layer or group. The bounds of the mask will be used to determine the output dimensions of the asset.  Keep in mind that a group mask will not affect that group's children without the include-ancestor-masks option enabled via a Generator Config file.
 
 ## Generator scares me and I want it to leave me alone 
-To disable Generator for ALL documents, go to _Photoshop -> Preferences -> Plug-ins_ and uncheck "Enable Generator". The _Web Assets_ plug-in will not generate assets until Generator is re-enabled in the Preferences dialog.
+To disable Generator for ALL documents, go to _Photoshop -> Preferences -> Plug-ins_ and uncheck "Enable Generator". The _Image Assets_ plug-in will not generate assets until Generator is re-enabled in the Preferences dialog.
 
 ## Exhaustive examples of layer names
 
@@ -113,15 +113,15 @@ To disable Generator for ALL documents, go to _Photoshop -> Preferences -> Plug-
 * ```foo.jpg-101%```
 
 
-### PNG quality examples
+### PNG bits per channel examples
 
-#### Good examples for PNGs with a quality parameter
+#### Good examples for PNGs with a bits per channel parameter
 * ```foo.png-8```
 * ```foo.png24```
 * ```foo.png-32```
-* ```foo.png24a``` (`24a` quality on PNG is the same as `32`)
+* ```foo.png24a``` (`24a` bits per channel on PNG is the same as `32`)
 
-#### Bad example for a PNG with a quality parameter
+#### Bad example for a PNG with a bits per channel parameter
 * ```foo.png-42```
 
 
@@ -179,7 +179,7 @@ To disable Generator for ALL documents, go to _Photoshop -> Preferences -> Plug-
 
 In Photoshop 15, it is possible to specify document-wide default asset specifications using the `default` keyword. This changes the manner in which assets are generated throughout the document. 
 
-Suppose you are working in a document named `test.psd` that has layer with a name like ```foo.png```. As an example of how to use default asset specifications in `test.psd`, create an empty layer anywhere in the document with the following name:
+Suppose you are working in a document named `test.psd` that has a layer with a name like ```foo.png```. As an example of how to use default asset specifications in `test.psd`, create an empty layer anywhere in the document with the following name:
 
 * ```default hi-res/```
 
