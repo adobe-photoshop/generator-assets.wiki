@@ -87,7 +87,7 @@ The generation of image assets is enabled on a per document basis and is off by 
 Because the _Image Assets_ plug-in creates a direct connection between the tagged layer name and the output file name / type, it is important to create unique names for your assets. If two layers are tagged with exactly the same name, only the first layer ( in the visual stack order of the layers panel ) will be created. 
 
 ## How can I get layers and groups that bleed off the canvas to appear as complete assets?
-Set configuration options clip-all-images-to-document-bounds and clip-all-images-to-artboard-bounds to `false` via a Generator Config file.  Assets that extend beyond the dimensions of the canvas will now be exported at their full size.
+Set configuration options `clip-all-images-to-document-bounds` and `clip-all-images-to-artboard-bounds` to `false` via a Generator Config file.  Assets that extend beyond the dimensions of the canvas will now be exported at their full size.
 
 To selectively create an asset that is cropped to the canvas with the above options set, _Select -> All_ then create a mask for the asset's layer or group. The bounds of the mask will be used to determine the output dimensions of the asset.  Keep in mind that a group mask will not affect that group's children without the include-ancestor-masks option enabled.
 
