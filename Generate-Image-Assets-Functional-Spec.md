@@ -67,9 +67,9 @@ When creating assets from unsaved documents, a folder called _Untitled-1-assets_
 If you specify that an asset should be generated into a subfolder, the subfolder will be created directly within the document's assets folder as described above.
 
 If you are working with a **Cloud Document**, then assets will be saved within the "Photoshop Cloud Associates" directory:
-`C:\Users\yourname\Documents\Adobe\Photoshop Cloud Associates`
-`-or-`
-`/Users/yourname/Documents/Adobe/Photoshop Cloud Associates`
+
+* WIN: `C:\Users\yourname\Documents\Adobe\Photoshop Cloud Associates`
+* MAC: `/Users/yourname/Documents/Adobe/Photoshop Cloud Associates`
 
 ## What happens with layers that are invisible?
 
