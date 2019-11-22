@@ -66,6 +66,11 @@ When creating assets from unsaved documents, a folder called _Untitled-1-assets_
 
 If you specify that an asset should be generated into a subfolder, the subfolder will be created directly within the document's assets folder as described above.
 
+If you are working with a **Cloud Document**, then assets will be saved within the "Photoshop Cloud Associates" directory:
+> C:\Users\yourname\Documents\Adobe\Photoshop Cloud Associates
+> or
+> /Users/yourname/Documents/Adobe/Photoshop Cloud Associates
+
 ## What happens with layers that are invisible?
 
 In Generator, we follow this simple rule: If a layer is invisible, it is *not* included in composites for parent layers. However, if a *tagged* layer is invisible, we still generate that layer as follows: We pretend it is visible and then, for any child layers, we determine their visibility appropriately (i.e. if the child layer would initially be invisible when the user made the parent layer visible, then we leave it invisible in the composite).
